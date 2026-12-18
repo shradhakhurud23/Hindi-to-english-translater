@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Translate Hindi into clear, natural English with AI."
+    />
+    <title>Hindi to English Translator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="/" aria-label="Bhasha home">
+          <span class="brand-mark" aria-hidden="true">भ</span>
+          <span>bhasha<span class="brand-period">.</span></span>
+        </a>
+        <span class="topbar-note"><span class="status-dot"></span> AI-powered translation</span>
+      </header>
+
+      <section class="hero" aria-labelledby="page-title">
+        <div class="eyebrow"><span class="eyebrow-line"></span> HINDI <span class="eyebrow-arrow">↗</span> ENGLISH</div>
+        <h1 id="page-title">Words travel.<br /><span>Meaning stays.</span></h1>
+        <p class="hero-copy">
+          Translate Hindi into natural, thoughtful English.<br class="desktop-break" />
+          Just the meaning, beautifully carried across.
+        </p>
+      </section>
+
+      <section class="translator-card" aria-label="Hindi to English translator">
+        <div class="language-bar">
+          <div class="language-choice">
+            <span class="language-symbol hindi-symbol">अ</span>
+            <span>Hindi</span>
+            <span class="language-tag">SOURCE</span>
+          </div>
+          <div class="swap-icon" aria-hidden="true">→</div>
+          <div class="language-choice target-language">
+            <span class="language-symbol english-symbol">A</span>
+            <span>English</span>
+            <span class="language-tag">TRANSLATION</span>
+          </div>
+        </div>
+
+        <div class="translation-panels">
+          <div class="panel source-panel">
+            <label class="sr-only" for="source-text">Hindi text to translate</label>
+            <textarea
+              id="source-text"
+              maxlength="5000"
+              placeholder="यहाँ हिंदी में लिखें या पेस्ट करें…"
+              spellcheck="false"
+            ></textarea>
+            <div class="panel-footer">
+              <span id="char-count">0 / 5000</span>
+              <button class="clear-button" id="clear-button" type="button" aria-label="Clear text" title="Clear text">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M6 7l1 13h10l1-13M9 7V4h6v3" /></svg>
+              </button>
+            </div>
+          </div>
+          <div class="panel result-panel" aria-live="polite" aria-busy="false">
+            <p class="result-placeholder" id="result-placeholder">
+              <span class="sparkle" aria-hidden="true">✳</span>
+              Your translation will appear here.
+            </p>
+            <p class="translation-text" id="translation-text" hidden></p>
+          </div>
+        </div>
+
+        <div class="card-footer">
+          <p class="privacy-note"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5 4 5v4.2c0 3.8 2.5 6.7 6 8.3 3.5-1.6 6-4.5 6-8.3V5l-6-2.5Zm-2.5 7.7 1.7 1.7 3.5-3.7" /></svg> Your text is processed securely</p>
+          <button class="translate-button" id="translate-button" type="button">
+            <span>Translate</span>
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5" /></svg>
+          </button>
+        </div>
+      </section>
+
+      <p class="page-footnote">A little closer, in every language.</p>
+    </main>
+    <div class="toast" id="toast" role="alert" hidden></div>
+  </body>
+</html>
